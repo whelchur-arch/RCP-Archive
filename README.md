@@ -1,2 +1,2 @@
 # OUTDATED
-Major changes are coming soon to this repository and its content, so assume current content as outdated, though most of the documents content wont change substantially. A Portion of the AI Generated Text, Roughly 35-40 AI Generated documents and All AI Generated Images will be deleted and replaced with fully human-made versions. Almost all of the code of the app will remain as is for the time being.
+Major changes are coming soon to this repository and its content, so assume current content as outdated, though most of the documents content wont change substantially. The new version is in development and no AI made writing or imagery will remain in it, a good portion of documents are already rewritten, theres about 500 in total.
